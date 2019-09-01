@@ -11,7 +11,7 @@ At the moment only single non-sliced packages are supported, other types need mo
 
 ### Single Package
 
-#### Not Sliced
+#### Non-sliced
 
 ```
 0x5A LLLL 0x00 BODY CRC16
