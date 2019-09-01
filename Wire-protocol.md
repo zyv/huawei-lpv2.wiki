@@ -69,3 +69,7 @@ TAG LENGTH VALUE
 | TAG    | 1B    | Tag ID               |
 | LENGTH | >= 1B | `len(VALUE)`, VarInt |
 | VALUE  | >= 0B | Value                |
+
+#### Variable-Length Integer (VarInt)
+
+See [Variable-length quantity](https://en.wikipedia.org/wiki/Variable-length_quantity).
