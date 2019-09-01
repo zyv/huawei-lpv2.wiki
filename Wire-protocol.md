@@ -1,6 +1,6 @@
 # Huawei Link Protocol V2
 
-## Network packets
+## Network Packets
 
 * Single package
   - Non-sliced
@@ -40,3 +40,24 @@ CRC16 = CRC-CCITT(0x5A LLLL 0x00 BODY, 0)
 | YY    | 1B    | unknown: slice index?           |
 | BODY  | 64K   | content                         |
 | CRC16 | 2B    | CRC-CCITT (XMODEM)              |
+
+### Multi Package
+
+
+## BODY Structure
+
+```
+SS CC TLV1 TLV2 ...
+```
+
+| Field | Width | Description      |
+| ----- | ----- | ---------------- |
+| SS    | 1B    | Service ID       |
+| CC    | 1B    | Command ID       |
+| TLVN  |       | Tag Length Value |
+
+### TLV Structure
+
+````
+TAG LENGTH VALUE
+````
