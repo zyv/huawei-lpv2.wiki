@@ -7,6 +7,17 @@
 3. Bonding parameters negotiation (`service_id=1`, `command_id=15`)
 4. (Optional) Bonding, if not already bonded (`service_id=1`, `command_id=14`)
 
-## Next steps
+## Next Steps
 
 Remaining communication is encrypted.
+
+## Universal Tags
+
+It seems that some tags are not bound to any specific service or command:
+
+| Tag | Description                                                                              |
+| --- | ---------------------------------------------------------------------------------------- |
+| 124 | Encryption marker, only known value is `0x01`                                            |
+| 125 | Initialisation vector for AES encryption                                                 |
+| 126 | Ciphertext (AES-CBC)                                                                     |
+| 127 | Indicates an error condition, followed by 4-byte error code, e.g. `00 01 8A 89` (101001) |
