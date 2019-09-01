@@ -17,11 +17,15 @@ At the moment only single non-sliced packages are supported, other types need mo
 0x5A LLLL 0x00 BODY CRC16
 ```
  
-| Field | Width | Description       |
+| Field | Width | Description        |
 | ----- | ----- | ------------------ |
-| LLLL  | 2B    | len(BODY) + 1      |
+| LLLL  | 2B    | `len(BODY) + 1`    |
 | BODY  | 64K   | content            |
-| CRC16 | 2B    | CRC-CCITT (XMODEM) <br> CRC16(0x5A LLLL 0x00 BODY)|
+| CRC16 | 2B    | CRC-CCITT (XMODEM) |
+
+```
+CRC16 = CRC-CCITT(0x5A LLLL 0x00 BODY, 0)
+```
 
 #### Sliced
 
@@ -29,10 +33,10 @@ At the moment only single non-sliced packages are supported, other types need mo
 0x5A LLLL XX YY BODY CRC16
 ```
 
-| Field | Width | Description               |
-| ----- | ----- | ------------------------- |
-| LLLL  | 2B    | len(BODY) + 2             |
-| XX    | 1B    | unknown: 0x01, 0x02, 0x03 |
-| YY    | 1B    | unknown: slice index?     |
-| BODY  | 64K   | content                   |
-| CRC16 | 2B    | CRC-CCITT (XMODEM)        |
+| Field | Width | Description                     |
+| ----- | ----- | ------------------------------- |
+| LLLL  | 2B    | `len(BODY) + 2`                 |
+| XX    | 1B    | unknown: `0x01`, `0x02`, `0x03` |
+| YY    | 1B    | unknown: slice index?           |
+| BODY  | 64K   | content                         |
+| CRC16 | 2B    | CRC-CCITT (XMODEM)              |
