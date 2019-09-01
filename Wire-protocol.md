@@ -44,7 +44,9 @@ CRC16 = CRC-CCITT(0x5A LLLL 0x00 BODY, 0)
 ### Multi Package
 
 
-## BODY Structure
+## Command Structure
+
+### BODY Structure
 
 ```
 SS CC TLV1 TLV2 ...
@@ -54,10 +56,16 @@ SS CC TLV1 TLV2 ...
 | ----- | ----- | ---------------- |
 | SS    | 1B    | Service ID       |
 | CC    | 1B    | Command ID       |
-| TLVN  |       | Tag Length Value |
+| TLVN  | >= 2B | Tag Length Value |
 
 ### TLV Structure
 
 ````
 TAG LENGTH VALUE
 ````
+
+| Field  | Width | Description          |
+| ------ | ----- | -------------------- |
+| TAG    | 1B    | Tag ID               |
+| LENGTH | >= 1B | `len(VALUE)`, VarInt |
+| VALUE  | >= 0B | Value                |
