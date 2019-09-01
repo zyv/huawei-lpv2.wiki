@@ -1,5 +1,10 @@
 # Communication Protocol
 
+## General Notes
+
+* All integers seem to be big-endian
+* Encryption is based on AES-CBC with PKCS7 padding
+
 ## Handshake
 
 1. Link parameter negotiation (`service_id=1`, `command_id=1`)
