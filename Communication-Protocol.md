@@ -1,4 +1,4 @@
-# Communication Protocol
+# High-Level Communication
 
 ## General Notes
 
