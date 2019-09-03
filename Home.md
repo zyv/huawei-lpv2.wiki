@@ -8,4 +8,5 @@ Welcome to the huawei-lpv2 wiki!
 ## Services
 
 * [DeviceConfig](./Service:-DeviceConfig)
+* [Notification](./Service:-Notification)
 * [LocaleConfig](./Service:-LocaleConfig)
