@@ -20,9 +20,22 @@ Remaining communication is encrypted.
 
 It seems that some tags are not bound to any specific service or command:
 
-| Tag | Description                                                                        |
-| --- | ---------------------------------------------------------------------------------- |
-| 124 | Encryption marker, only known value is `0x01`                                      |
-| 125 | Initialisation vector for AES encryption                                           |
-| 126 | Ciphertext (AES-CBC)                                                               |
-| 127 | Error condition indicator, contains 4-byte error code, e.g. `00 01 8A 89` (101001) |
+| Tag | Description                                                 |
+| --- | ----------------------------------------------------------- |
+| 124 | Encryption marker, only known value is `0x01`               |
+| 125 | Initialisation vector for AES encryption                    |
+| 126 | Ciphertext (AES-CBC)                                        |
+| 127 | Acknowledgement: 4-byte code, e.g. `00 01 86 A0` (`100000`) |
+
+### Result Codes
+
+* `100000`: OK
+* `100001`: Failure
+* `100002`: Request not supported
+* `100003`: Permission denied
+* `100004`: System busy
+* `100005`: Format error
+* `100006`: Parameter error
+* `100007`: Out of memory
+* `100008`: Response timeout
+ 
