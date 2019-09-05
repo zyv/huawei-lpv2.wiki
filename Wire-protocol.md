@@ -65,12 +65,16 @@ SS CC TLV1 TLV2 ...
 TAG LENGTH VALUE
 ````
 
-| Field  | Width | Description          |
-| ------ | ----- | -------------------- |
-| TAG    | 1B    | Tag ID               |
-| LENGTH | >= 1B | `len(VALUE)`, VarInt |
-| VALUE  | >= 0B | Value                |
+| Field  | Width | Description                                    |
+| ------ | ----- | ---------------------------------------------- |
+| TAG    | 1B    | Tag ID, may indicate nesting (see below)       |
+| LENGTH | >= 1B | `len(VALUE)`, VarInt                           |
+| VALUE  | >= 0B | Value: integer, bytes, further TLVs            |
 
 #### Variable-Length Integer (VarInt)
 
 See [Variable-length quantity](https://en.wikipedia.org/wiki/Variable-length_quantity).
+
+#### Nested TLVs
+
+If `TAG` MSB is set, this TLV contains one or more nested TLVs.
