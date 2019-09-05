@@ -3,7 +3,7 @@
 ## General Notes
 
 * All integers seem to be big-endian
-* Encryption is based on AES-CBC with PKCS7 padding
+* Encryption is based on AES-256-CBC with PKCS7 padding
 
 ## Handshake
 
