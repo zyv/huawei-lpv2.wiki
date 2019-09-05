@@ -11,10 +11,11 @@
 2. Challenge-response authentication (`service_id=1`, `command_id=19`)
 3. Bonding parameters negotiation (`service_id=1`, `command_id=15`)
 4. (Optional) Bonding, if not already bonded (`service_id=1`, `command_id=14`)
+5. Encrypted commands exchange (e.g. product information discovery, etc.)
 
 ## Next Steps
 
-Remaining communication is encrypted.
+Remaining communication is encrypted and constitutes a stream of commands and acknowledgements. Some services are known to use data streams, which are not wrapped in TLVs.
 
 ## Universal Tags
 
@@ -24,7 +25,7 @@ It seems that some tags are not bound to any specific service or command:
 | --- | ----------------------------------------------------------- |
 | 124 | Encryption marker, only known value is `0x01`               |
 | 125 | Initialisation vector for AES encryption                    |
-| 126 | Ciphertext (AES-CBC)                                        |
+| 126 | Ciphertext (AES-256-CBC)                                    |
 | 127 | Acknowledgement: 4-byte code, e.g. `00 01 86 A0` (`100000`) |
 
 ### Result Codes
