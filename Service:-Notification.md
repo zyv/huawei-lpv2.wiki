@@ -5,13 +5,15 @@
 | Command ID | Name        |
 | ---------- | ----------- |
 | 1          | Message     |
+| 2          | Constraint  |
+| 5          | PushPrompt  |
 
 ## Tags
 
-| Tag | Width | Name        | Description                  |
-| --- | ----- |------------ | ---------------------------- |
-| 1   | 2B    | MessageId   | Running ID, overflows at 256 |
-| 2   | 1B    | MessageType | `01` `0C` `7F`               |
-| 3   | 1B    | Vibration   | `00` `01`                    |
-| 4   | ?     | ?           | ?                            |
-| 132 | ?     | ?           | ?                            |
+| Tag | Width | Name        | Description                                       |
+| --- | ----- |------------ | ------------------------------------------------- |
+| 1   | 2B    | MessageId   | Running ID, overflows at 256                      |
+| 2   | 1B    | MessageType | `0x01`: Phone Call, `0x0C`, `0x7F`: Notification  |
+| 3   | 1B    | Vibration   | `0x00` `0x01`                                     |
+| 4   | ?     | ?           | ?                                                 |
+| 132 | ?     | ?           | 140, 141, 14, 15, 16                              |
