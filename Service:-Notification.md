@@ -14,6 +14,6 @@
 | --- | ----- |------------ | ------------------------------------------------- |
 | 1   | 2B    | MessageId   | Running ID, overflows at 256                      |
 | 2   | 1B    | MessageType | `0x01`: Phone Call, `0x0C`, `0x7F`: Notification  |
-| 3   | 1B    | Vibration   | `0x00` `0x01`                                     |
+| 3   | 1B    | Vibration   | `0x00`: OFF, `0x01`: ON                           |
 | 4   | ?     | ?           | ?                                                 |
 | 132 | ?     | ?           | 140, 141, 14, 15, 16                              |
