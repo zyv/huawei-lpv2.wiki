@@ -7,6 +7,8 @@ Welcome to the huawei-lpv2 wiki!
 
 ## Services
 
-* [DeviceConfig](./Service:-DeviceConfig)
-* [Notification](./Service:-Notification)
-* [LocaleConfig](./Service:-LocaleConfig)
+| ID  | Name                                    |
+| --- | --------------------------------------- |
+| 1   | [DeviceConfig](./Service:-DeviceConfig) |
+| 2   | [Notification](./Service:-Notification) |
+| 12  | [LocaleConfig](./Service:-LocaleConfig) |
