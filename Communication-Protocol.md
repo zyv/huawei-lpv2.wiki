@@ -3,7 +3,7 @@
 ## General Notes
 
 * All integers seem to be big-endian
-* Encryption is based on AES-256-CBC with PKCS7 padding
+* Encryption is based on AES-128-CBC with PKCS7 padding
 
 ## Handshake
 
@@ -25,7 +25,7 @@ It seems that some tags are not bound to any specific service or command:
 | --- | ----------------------------------------------------------- |
 | 124 | Encryption marker, only known value is `0x01`               |
 | 125 | Initialisation vector for AES encryption                    |
-| 126 | Ciphertext (AES-256-CBC)                                    |
+| 126 | Ciphertext (AES)                                            |
 | 127 | Acknowledgement: 4-byte code, e.g. `00 01 86 A0` (`100000`) |
 
 ### Result Codes
