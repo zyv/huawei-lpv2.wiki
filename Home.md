@@ -11,4 +11,5 @@ Welcome to the huawei-lpv2 wiki!
 | --- | --------------------------------------- |
 | 1   | [DeviceConfig](./Service:-DeviceConfig) |
 | 2   | [Notification](./Service:-Notification) |
+| 7   | [Fitness](./Service:-Fitness)           |
 | 12  | [LocaleConfig](./Service:-LocaleConfig) |
