@@ -61,6 +61,8 @@ SS CC TLV1 TLV2 ...
 
 ### TLV Structure
 
+Inspired by ASN.1 X.690 DER encoding.
+
 ````
 TAG LENGTH VALUE
 ````
