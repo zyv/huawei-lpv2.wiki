@@ -39,4 +39,4 @@ It seems that some tags are not bound to any specific service or command:
 * `100006`: Parameter error
 * `100007`: Out of memory
 * `100008`: Response timeout
- 
+* `100009`: Error
