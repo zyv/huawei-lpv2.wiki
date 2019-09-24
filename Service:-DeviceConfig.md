@@ -2,14 +2,15 @@
 
 **Service ID: 1**
 
-| Command ID | Name        |
-| ---------- | ----------- |
-| 1          | LinkParams  |
-| 5          | SetTime     |
-| 7          | ProductType |
-| 14         | Bond        |
-| 15         | BondParams  |
-| 19         | Auth        |
+| Command ID | Name         |
+| ---------- | ------------ |
+| 1          | LinkParams   |
+| 5          | SetTime      |
+| 5          | SetAutoLight |
+| 7          | ProductType  |
+| 14         | Bond         |
+| 15         | BondParams   |
+| 19         | Auth         |
 
 ## Tags
 
