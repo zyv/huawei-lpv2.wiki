@@ -8,6 +8,7 @@
 | 5          | SetTime           |
 | 5          | ActivateOnRotate  |
 | 7          | ProductType       |
+| 8          | BatteryLevel      |
 | 14         | Bond              |
 | 15         | BondParams        |
 | 19         | Auth              |
