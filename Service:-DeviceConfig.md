@@ -9,6 +9,7 @@
 | 5          | ActivateOnRotate  |
 | 7          | ProductType       |
 | 8          | BatteryLevel      |
+| 13         | FactoryReset      |
 | 14         | Bond              |
 | 15         | BondParams        |
 | 19         | Auth              |
