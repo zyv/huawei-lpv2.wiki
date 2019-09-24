@@ -6,12 +6,12 @@
 | ---------- | ----------------- |
 | 1          | LinkParams        |
 | 5          | SetTime           |
-| 5          | SetAutoLight      |
+| 5          | ActivateOnRotate  |
 | 7          | ProductType       |
 | 14         | Bond              |
 | 15         | BondParams        |
 | 19         | Auth              |
-| 27         | SetScreenRotation |
+| 27         | NavigateOnRotate  |
 
 ## Tags
 
