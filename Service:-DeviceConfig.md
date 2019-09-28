@@ -13,7 +13,7 @@
 | 14         | Bond              |
 | 15         | BondParams        |
 | 19         | Auth              |
-| 26         | LeftRightHand     |
+| 26         | LeftRightWrist    |
 | 27         | NavigateOnRotate  |
 
 ## Tags
