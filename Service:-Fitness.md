@@ -6,6 +6,7 @@
 | ---------- | -------------- |
 | 2          | SetUserInfo    |
 | 3          | GetTodayTotals |
+| 21         | GetUserInfo    |
 | 22         | TruSleepState  |
 | 23         | HRMonitorState |
-| 27         | GetUserInfo    |
+
