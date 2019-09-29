@@ -17,6 +17,7 @@
 | 19         | Auth               |
 | 26         | LeftRightWrist     |
 | 27         | NavigateOnRotate   |
+| 29         | RequestDNDStatus   |
 
 ## Tags
 
