@@ -7,6 +7,7 @@
 | 1          | LinkParams         |
 | 2          | SupportedServices  |
 | 3          | SupportedCommands  |
+| 4          | DisplayDateFormat  |
 | 5          | SetTime            |
 | 5          | ActivateOnRotate   |
 | 7          | ProductType        |
