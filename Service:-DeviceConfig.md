@@ -5,7 +5,8 @@
 | Command ID | Name               |
 | ---------- | ------------------ |
 | 1          | LinkParams         |
-| 2          | ServiceCapabilites |
+| 2          | SupportedServices  |
+| 3          | SupportedCommands  |
 | 5          | SetTime            |
 | 5          | ActivateOnRotate   |
 | 7          | ProductType        |
