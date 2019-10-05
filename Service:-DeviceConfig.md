@@ -9,12 +9,15 @@
 | 3          | SupportedCommands  |
 | 4          | SetDateFormat      |
 | 5          | SetTime            |
-| 5          | ActivateOnRotate   |
 | 7          | ProductType        |
 | 8          | BatteryLevel       |
+| 9          | ActivateOnRotate   |
+| 11         | ?                  |
+| 12         | ?                  |
 | 13         | FactoryReset       |
 | 14         | Bond               |
 | 15         | BondParams         |
+| 18         | ?                  |
 | 19         | Auth               |
 | 26         | LeftRightWrist     |
 | 27         | NavigateOnRotate   |
