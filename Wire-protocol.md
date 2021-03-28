@@ -5,9 +5,17 @@
 * Single package
   - Non-sliced
   - Sliced
-* Multi package
+* Partial (incomplete) package
 
-At the moment only single non-sliced packages are supported, other types need more research.
+Single non-sliced packages are used for short primitive commands and responses.
+
+Sliced packages seem to be some sort of high-level packet fragmentation scheme to prevent running into ATT attribute value length limit (512 bytes).
+
+Partial packages are packets apparently fragmented at a lower level (split without re-wrapping individual parts with the normal package structural elements like header and checksum). They can be thus reassembled verbatim.
+
+> N.B. At the moment only single non-sliced packages are supported, other types need more research.
+
+> N.B. Check out this [Stack Overflow answer](https://stackoverflow.com/a/38914831/5132088) for the details about Bluetooth packet size limits.
 
 ### Single Package
 
@@ -33,17 +41,15 @@ CRC16 = CRC-CCITT(0x5A LLLL 0x00 BODY, 0)
 0x5A LLLL XX YY BODY CRC16
 ```
 
-| Field | Width | Description                     |
-| ----- | ----- | ------------------------------- |
-| LLLL  | 2B    | `len(BODY) + 2`                 |
-| XX    | 1B    | Unknown: `0x01`, `0x02`, `0x03` |
-| YY    | 1B    | Unknown: slice index?           |
-| BODY  | 64K   | Command                         |
-| CRC16 | 2B    | CRC-CCITT (XMODEM)              |
+| Field | Width | Description                      |
+| ----- | ----- | -------------------------------- |
+| LLLL  | 2B    | `len(BODY) + 2`                  |
+| XX    | 1B    | Sliced flag: `0x1`, `0x2`, `0x3` |
+| YY    | 1B    | Slice index                      |
+| BODY  | 64K   | Command                          |
+| CRC16 | 2B    | CRC-CCITT (XMODEM)               |
 
-### Multi Package
-
-Needs more research.
+Apparently `0x3` is used as a magic value to mark sliced packets.
 
 ## Command Structure
 
