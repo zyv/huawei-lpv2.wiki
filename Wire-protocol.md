@@ -2,6 +2,8 @@
 
 ## Network Packets
 
+Packet types in a nutshell:
+
 * Single package
   - Non-sliced
   - Sliced
@@ -13,7 +15,7 @@ Sliced packages seem to be some sort of high-level packet fragmentation scheme t
 
 Multi packages are apparently fragmented at a lower level (split without re-wrapping individual parts with the normal package structural elements like header and checksum). They can be thus reassembled verbatim.
 
-> N.B. At the moment only single non-sliced packages are supported, other types need more research.
+> N.B. At the moment only single non-sliced packages are supported by the current code, other types need more research.
 
 > N.B. Check out this [Stack Overflow answer](https://stackoverflow.com/a/38914831/5132088) for the details about Bluetooth packet size limits.
 
