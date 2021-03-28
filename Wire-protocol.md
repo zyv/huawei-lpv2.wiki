@@ -5,7 +5,7 @@
 * Single package
   - Non-sliced
   - Sliced
-* Partial (incomplete) package
+* Multi (partial) package
 
 Single non-sliced packages are used for short primitive commands and responses.
 
@@ -50,6 +50,10 @@ CRC16 = CRC-CCITT(0x5A LLLL 0x00 BODY, 0)
 | CRC16 | 2B    | CRC-CCITT (XMODEM)               |
 
 Apparently `0x3` is used as a magic value to mark sliced packets.
+
+### Multi Package
+
+Just re-assemble in single packages as is.
 
 ## Command Structure
 
