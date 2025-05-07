@@ -40,18 +40,24 @@ CRC16 = CRC-CCITT(0x5A LLLL 0x00 BODY, 0)
 #### Sliced
 
 ```
-0x5A LLLL XX YY BODY CRC16
+0x5A LLLL XX YY SLICE-BODY CRC16
 ```
 
-| Field | Width | Description                      |
-| ----- | ----- | -------------------------------- |
-| LLLL  | 2B    | `len(BODY) + 2`                  |
-| XX    | 1B    | Sliced flag: `0x1`, `0x2`, `0x3` |
-| YY    | 1B    | Slice index                      |
-| BODY  | 64K   | Command                          |
-| CRC16 | 2B    | CRC-CCITT (XMODEM)               |
+| Field       | Width | Description                      |
+| ----------- | ----- | -------------------------------- |
+| LLLL        | 2B    | `len(BODY) + 2`                  |
+| XX          | 1B    | Sliced flag: `0x1`, `0x2`, `0x3` |
+| YY          | 1B    | Slice index                      |
+| SLICE-BODY  | 64K   | Command                          |
+| CRC16       | 2B    | CRC-CCITT (XMODEM)               |
 
-Apparently `0x3` is used as a magic value to mark sliced packets.
+For the slice flag:
+- `0x1` is the first sliced packet
+- `0x2` is a following sliced packet, except the last one:
+- `0x3` is the last sliced packet
+
+The concatenation of the SLICE-BODY of all sliced packets is the full BODY for parsing/serialization.
+In particular this means that only the first sliced packet will contain the Service ID and Command ID.
 
 ### Multi Package
 
