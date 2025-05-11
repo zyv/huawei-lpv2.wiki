@@ -45,7 +45,7 @@ CRC16 = CRC-CCITT(0x5A LLLL 0x00 BODY, 0)
 
 | Field       | Width | Description                      |
 | ----------- | ----- | -------------------------------- |
-| LLLL        | 2B    | `len(BODY) + 2`                  |
+| LLLL        | 2B    | `len(SLICE-BODY) + 2`            |
 | XX          | 1B    | Sliced flag: `0x1`, `0x2`, `0x3` |
 | YY          | 1B    | Slice index                      |
 | SLICE-BODY  | 64K   | Command                          |
